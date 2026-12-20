@@ -1,6 +1,6 @@
 # Notice
 
-The MIT licence in [LICENSE](LICENSE) covers the code in this repository. The
+The MITNC-1.0 licence in [LICENSE](LICENSE) covers the code in this repository. The
 outputs and the data they are built from carry their own terms.
 
 ## Outputs

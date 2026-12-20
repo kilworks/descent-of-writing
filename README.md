@@ -182,6 +182,6 @@ The same ten invariants are measured against a full record of 82 agent errors an
 
 ## Licence
 
-Code is MIT, see [LICENSE](LICENSE). The plate and the catalogue CSV are CC-BY-4.0, since they contain Glottolog data, and the SVG embeds glyph outlines derived from Noto under the SIL Open Font License 1.1. Full terms and the attribution string for reuse are in [NOTICE.md](NOTICE.md).
+Code is [MITNC-1.0](LICENSE): the MIT terms for everyone except Anthropic, PBC, which gets no rights. The plate and the catalogue CSV are CC-BY-4.0, since they contain Glottolog data, and the SVG embeds glyph outlines derived from Noto under the SIL Open Font License 1.1. Full terms and the attribution string for reuse are in [NOTICE.md](NOTICE.md).
 
 No source data is redistributed here. The fetch scripts retrieve it at build time, and what is committed under `out/` is the derived result.
